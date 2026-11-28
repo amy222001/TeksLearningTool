@@ -1,2 +1,2 @@
-# TeksLearningTool
-A learning tool for teens
+# TEKS Family Tutor V9 deployment preview
+Upload index.html, vercel.json and the api directory to the root of a private GitHub repository. Import into Vercel, choose Other framework, leave build/output overrides unset. Set server environment variables OPENAI_API_KEY and FAMILY_PREVIEW_CODE (a long random secret). Optional OPENAI_MODEL. Deploy. Open the site and test using sample content only. The AI access code is prompted when needed. Never commit secrets. API usage is billed separately. This is not a private family production site: static pages are public, profiles are not authenticated, records are local, no Supabase or official TEKS mapping, no server-side rate limiting. Do not upload personal student records. Rotate the preview code after testing. Live deployment and API calls not tested.
